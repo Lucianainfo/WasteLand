@@ -114,7 +114,7 @@ Venues list unsold food, visitors reserve portions and get a pickup code. Prices
 
 Simulated customers only; no real sales data; one-portion purchases; no venue labour or packaging cost. No formal user test or field test has been done.
 
-**Informal peer check.** As reported by the team on 28 November 2026, the site was opened, tried and analysed by four other students of Liceul Teoretic „Orizont”, filiala Durlești, who are authors of the other projects in the group. The date, tasks, notes and measurements were not recorded, so no results are claimed. This is not a formal usability test.
+**Informal peer check.** As reported by the team on 28 November 2026, the site was opened, tried and analysed by four other students of Liceul Teoretic „Orizont”, filiala Durlești, who are authors of the other projects in the group. The date, tasks, notes and measurements were not recorded, so no results are claimed. This is not a formal usability test. A protocol with blank record sheets for such a test is prepared in docs/USABILITY_TEST.md; it has not been run.
 
 ## 9. Responsible AI and privacy
 

@@ -19,6 +19,7 @@
 | #9 2026-11-12 | Cost model and Research page | Economics module and page | Bakery return, running cost | Hobby plan is non-commercial; commissions unverified | Documents | |
 | #10 2026-11-12 | Competition documents | Document and poster builders | Abstract, annex, poster, pitch | Layout overflows fixed | New track guide | |
 | #11 2026-11-28 | Adapt to the new track guide | PDF builder | Template A headings; research plan, full paper, this table, Romanian pitch; reported costs and peer check | No new experiment was run; results unchanged; details of 3 references matched Crossref records | Pilot; author's own column | |
+| #12 2026-11-28 | Prepare a real usability and classroom test | — | Test kit with five tasks, questionnaire and blank record sheets | Not run yet; no results | Supervisor approval; run the test and log it that day | |
 
 **Informal peer check (not a formal test).** As reported by the team on 28 November 2026, the site was opened, tried and analysed by four other students of Liceul Teoretic „Orizont”, filiala Durlești, who are authors of the other projects in the group. The date, tasks, notes and measurements were not recorded, so no results are claimed.
 

@@ -462,6 +462,8 @@ The layout of the abstract and the logbook was **not** checked against the offic
 
 The working hours are an estimate reported on 28 November 2026; they were not timed.
 
+**Testing with people.** A formal usability and classroom test **has not been run yet**. The [test kit](docs/USABILITY_TEST.md) has the tasks, the questionnaire and blank record sheets.
+
 **Informal peer check (not a formal test).** As reported by the team on 28 November 2026, the site was opened, tried and analysed by four other students of the same school who are authors of the other projects. No tasks, notes or measurements were recorded, so no results are claimed.
 
 ---
