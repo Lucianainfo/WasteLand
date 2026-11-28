@@ -29,6 +29,27 @@ Speaker: Luciana Posturusu. This is a script to learn from, not to read out: say
 3. Page *Research*: the four verdicts, the benchmark table, the exponent sweep, and the bakery calculator (move the sliders).
 4. Fallback if the site is slow: screenshots of steps 1–3.
 
+## Varianta în română (aproximativ 3 minute)
+
+**0:00 · Problema.** „În 2022 s-au irosit 1,05 miliarde de tone de mâncare, iar 19% din mâncarea ajunsă la consumatori a fost aruncată. Mult se pierde la un singur moment: ora închiderii. Brutăria are pâine pe care nu o poate păstra până mâine.”
+
+**0:25 · Ideea.** „WasteLand afișează mâncarea în ultimele trei ore înainte de închidere, iar prețul scade pe măsură ce se apropie închiderea, de la 30% la 70% reducere. Clientul plătește mai puțin, localul recuperează bani și mâncarea e consumată. Serverul calculează fiecare preț.”
+
+**0:55 · Întrebarea.** „Curba de preț bate regulile simple, o reducere fixă de 50% sau o scădere liniară? Ipotezele au fost scrise înainte de rulare: cu cel puțin 25% mai multe porții salvate și cu cel puțin 18% mai multe venituri. Apoi 18.000 de seri simulate, în nouă scenarii de cerere, cu patru reguli care vând acelorași clienți.”
+
+**1:35 · Rezultatul sincer.** „Toate cele patru ipoteze sunt confirmate doar parțial. Față de reducerea fixă de 50%, WasteLand salvează cu 19,0% mai multe porții și aduce cu 11,1% mai mulți bani: real, dar sub ținte, iar țintele nu au fost schimbate. Față de scăderea liniară diferența e de 0,6% și 0,4%, practic nimic. Exponentul 1,3 nu e un optim clar. O reducere fixă de 67% salvează mai multă mâncare: WasteLand salvează cu 13,3% mai puține porții, dar aduce cu 23,2% mai mulți bani. Iar dacă nimeni nu așteaptă scăderea prețului, reducerea fixă de 50% câștigă mai mult.”
+
+**2:25 · Banii.** „Pentru o brutărie cu 15 produse nevândute pe zi la 60 de lei, WasteLand recuperează circa 9.012 lei pe lună, aproximativ 448 de euro, și circa 5.380 de euro pe an. Demonstrația e gratuită, dar planul gratuit Vercel nu e pentru uz comercial, deci un pilot plătit costă circa 18,52 euro pe lună.”
+
+**2:50 · Limite și IA.** „E o simulare cu clienți presupuși; pasul următor e un pilot cu o brutărie reală. Claude Code a scris mare parte din cod, iar fiecare prompt este în AI_USAGE.md.”
+
+## What did you do yourself? / Ce ai făcut tu?
+
+Write only what is true, before the defense. / Scrie doar ce este adevărat, înainte de susținere.
+
+- I opened, tried and analysed the sites of the other four authors (reported by the team on 28 November 2026). / Am deschis, am încercat și am analizat site-urile celorlalți patru autori.
+- __________
+
 ## Questions and short answers (7 minutes)
 
 Before you use any answer, read the code or the page it points to, so that it is true for you.

@@ -43,7 +43,7 @@ For reviewers: every claim below points to a file or a test that can be checked,
 
 * No real sales data: demand is assumed (nine scenarios, six variations); a one-bakery pilot is the missing experiment.
 * All four hypotheses are only partially supported; the 1.3 exponent is a plateau, not a proven optimum; the advantage over a fixed discount disappears if no customer waits for the price to fall.
-* Unverified inputs: the 25–30% commission rates (the supervisor's figures), the disposal-cost placeholder, and three literature references written from memory. (The Vercel Pro price, USD 20 a month excluding VAT, was confirmed on vercel.com/pricing on 12 November 2026 (screenshot sent by the student).)
+* Unverified inputs: the 25–30% commission rates (the supervisor's figures), the disposal-cost placeholder, and the full texts of three literature references (their bibliographic details were checked against Crossref on 28 November 2026). (The Vercel Pro price, USD 20 a month excluding VAT, was confirmed on vercel.com/pricing on 12 November 2026 (screenshot sent by the student).)
 * The pre-registration was written before the simulator but was not committed to Git before the run (its hash is stored in the results).
 * Team size: a solo entry. The supervisor said this is fine (the student's word, recorded on 12 November 2026); the student carries both roles.
 
@@ -131,7 +131,7 @@ Apps such as **Too Good To Go** already rescue a lot of food, mostly as "surpris
 | Role | Name |
 |---|---|
 | Student developer | Luciana Posturusu |
-| Supervisor | Azamat Jayush |
+| Supervisor | Azamat Jauysh |
 
 Team size: 1 student (solo entry), within the category's 1–2 student limit.
 
@@ -175,6 +175,18 @@ The structure deliberately mirrors the author's earlier project, ClimaWatch: the
 ---
 
 ## 4. Architecture
+
+```mermaid
+flowchart LR
+  V[Visitor or venue] --> UI[React app]
+  UI --> API[Serverless API on Vercel]
+  API --> DB[(Upstash Redis)]
+  API --> PRICE[api/_lib/pricing.ts]
+  PRICE --> BM[research/benchmark.ts]
+  BM --> JSON[(benchmark.json)]
+  JSON --> UI
+  JSON --> DOCS[Abstract, annex, poster]
+```
 
 ```
 Browser (React)                     Server (serverless functions on Vercel)
@@ -431,6 +443,26 @@ The PDFs are the HTML files printed with headless Chrome (`chrome --headless --n
 | Pre-registration | [research/PREREGISTRATION.md](research/PREREGISTRATION.md) |
 
 The layout of the abstract and the logbook was **not** checked against the official MoldSEF Templates A and B (not available when they were written); the student should compare them.
+
+### 8.11 Competition documents (new track guide, 28 November 2026)
+
+- [Research plan](docs/moldsef/WasteLand_Research_Plan.pdf) · [Research paper](docs/moldsef/WasteLand_Research_Paper.pdf) · [Logbook (Anexa 3)](docs/moldsef/WasteLand_Logbook.pdf)
+- The abstract now uses the Template A headings of the track guide; the pitch is in English and Romanian.
+- `node docs/moldsef/build.mjs` rebuilds the plan, paper and logbook PDFs.
+- The bibliographic details of Gallego and van Ryzin, Su, and Efron and Tibshirani were checked against their Crossref records on 28 November 2026; the full texts were not read in that check.
+
+**Cost to build the prototype**
+
+| Item | Cost |
+|---|---|
+| AI assistant: Claude Pro, paid by the author (as reported) | US$24 |
+| Hosting (Vercel) and code storage (GitHub): nothing paid | US$0 |
+| Database (Upstash free tier) | US$0 |
+| Working hours (not priced) | About 13 hours (estimate) |
+
+The working hours are an estimate reported on 28 November 2026; they were not timed.
+
+**Informal peer check (not a formal test).** As reported by the team on 28 November 2026, the site was opened, tried and analysed by four other students of the same school who are authors of the other projects. No tasks, notes or measurements were recorded, so no results are claimed.
 
 ---
 

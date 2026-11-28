@@ -50,6 +50,10 @@ The student's prompts, verbatim (spelling as typed):
 - Every statistic links to its source. The impact calculator lists its factors and sources in the interface.
 - The site says openly that the partner venues are a simulated demo network.
 
+## 28 November 2026: new track guide
+
+At the request of a classmate helping the student, Claude Code (model claude-sonnet-5-5) put the abstract into the Template A headings, wrote the research plan, full paper, Anexa 3 logbook table and the Romanian pitch, added a diagram and a cost table to the README, added the school to the poster, recorded the costs, working hours and informal peer check as the team reported them, and checked the details of three references (Gallego and van Ryzin, Su, Efron and Tibshirani) against their Crossref records. The full texts were not read in that check. The supervisor's name, written "Jayush" before, was changed to "Jauysh" to match the supervisor's email address. No experiment was run again. The student's own checks of these files are still to be done.
+
 ## Reproducing the process
 
 ```bash

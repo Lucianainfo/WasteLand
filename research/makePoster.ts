@@ -69,7 +69,7 @@ const html = `<!doctype html>
 <body>
 <header>
   <h1>Does a price that falls toward closing time rescue more food?</h1>
-  <p>WasteLand · Luciana Posturusu (Grade 12) · Supervisor: Azamat Jayush · Software Development / Food waste</p>
+  <p>WasteLand · Luciana Posturusu (Grade 12) · Liceul Teoretic „Orizont”, filiala Durlești · Supervisor: Azamat Jauysh · III. Information Technology</p>
 </header>
 
 <div class="band">
